@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <title>LOG | Life Of Graphics</title>
+  <link rel="stylesheet" href="./styles.css?v=20260526-6" />
+</head>
+
+<body>
+  <div class="scroll-meter" aria-hidden="true"><span></span></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <header class="site-header" data-reveal>
+    <a class="brand-mark" href="#top" aria-label="LOG home">
+      <!-- Header brand text: top-left LOG mark and full service name. -->
+      <span>LOG</span>
+      <small>Life Of Graphics</small>
+    </a>
+    <nav aria-label="페이지 섹션">
+      <!-- Header nav labels: change these if section names change. href targets must match section ids. -->
+      <a href="#system">System</a>
+      <a href="#archive">Archive</a>
+      <a href="#access">Access</a>
+    </nav>
+    <!-- Motionless toggle: use this on exhibition machines that struggle with scroll motion. -->
+    <button class="motion-toggle" type="button" aria-pressed="false" data-motion-toggle>Motion</button>
+  </header>
+
+  <main id="top">
+    <section class="hero scene" data-scene>
+      <div class="hero-copy" data-parallax="-0.12">
+        <!-- Hero text: first screen kicker, main brand name, and primary one-line brand statement. -->
+        <p class="kicker">Life Of Graphics</p>
+        <h1>LOG</h1>
+        <p class="hero-line">A daily record system that turns life into graphic output.</p>
+      </div>
+
+      <!-- Hero visual: replace the canvas with an img/video if needed. Keep the asset square; CSS displays it as 1:1. -->
+      <div class="hero-stage" aria-label="대표 그래픽 이미지 자리" data-parallax="0.2">
+        <!-- Random hero image: script.js chooses one existing file from assets/hero/hero1.png through hero5.png. -->
+        <img id="random-hero-image" alt="LOG generated graphic sample" hidden />
+        <canvas id="hero-canvas" width="900" height="900"></canvas>
+        <div class="stage-frame"></div>
+        <div class="stage-label">
+          <!-- Hero visual label: small caption shown over the representative square image. -->
+          <span>Make Your Own Graphic</span>
+          <strong>LOG</strong>
+        </div>
+      </div>
+
+      <div class="hero-meta" data-reveal>
+        <!-- Hero footer chips: small metadata labels at the bottom of the first screen. -->
+        <span>Scroll Prototype</span>
+        <span>Brand Website</span>
+        <span>Single Page</span>
+      </div>
+    </section>
+
+    <section class="statement scene" data-scene>
+      <div class="statement-pin">
+        <!-- Statement title: large scroll-reactive words in section 01. -->
+        <p class="section-index">01</p>
+        <h2>
+          <span data-scrub-text>Record</span>
+          <span data-scrub-text>Translate</span>
+          <span data-scrub-text>Archive</span>
+        </h2>
+      </div>
+      <div class="statement-copy" data-reveal>
+        <!-- Statement body: short concept paragraph next to the pinned words. -->
+        <p>LOG에서는 나의 일상을 그래픽 조각의 형태로 만들어 <br />저장하는 경험을 선사합니다.</p>
+      </div>
+    </section>
+
+    <section class="phone-section scene" id="system" data-scene>
+      <div class="phone-sticky">
+        <!-- System phone visual: use this for an app screenshot/mockup. The main image area is square. -->
+        <div class="phone-shell" aria-label="앱 화면 스크린샷 자리" data-unlock>
+          <div class="phone-top">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-screen">
+            <div class="phone-visual">
+              <img src="./assets/screenshots/app-screenshot-area.png" alt="LOG 앱 화면 스크린샷" />
+              <!-- Phone visual label: caption over the square app image area. -->
+
+            </div>
+            <div class="phone-fields">
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+          </div>
+          <div class="lock-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="system-copy">
+        <article data-reveal>
+          <!-- System copy block 01: headline and overview beside the app screenshot. -->
+          <p class="section-index">02</p>
+          <h2>Input System</h2>
+          <p>하루를 보내며, 걸은 거리와 시간, 먹은 음식, 대화한 사람의 수 <br />등의 요소를 감정 상태와 함께 기록하면, 이를 특수한 알고리즘을 통해 픽셀 그래픽으로 변환합니다.</p>
+        </article>
+        <article data-reveal>
+          <!-- System copy block 02: category explanation. -->
+          <h3>Category</h3>
+          <p>- 이동 : 하루동안 얼마나 많이, 멀리 걸었는지 기록합니다. 주로 <br />수직 수평선에 관여합니다.<br /> - 식사 : 하루동안 어떤 음식을 먹었는지 기록합니다. 주로 원이나 점
+            형태와 관련이 있습니다.<br /> - 대화 : 하루동안 어떤 사람들과 얼마나 많은 대화를 나누었는지 기록합니다. 주로 직선과 반사와 연관이 있습니다.<br /> - 작업 : 하루동안 얼마나
+            생산적으로 활동했는지 기록합니다. <br />주로 격자무늬와 관련이 있습니다.<br />
+            - 휴식 : 하루동안 얼마나 충분히 휴식을 취했는지 기록합니다.<br />주로 크롭이나 마스킹과 관련이 있습니다.
+            <br /> - 상태 : 오늘 하루의 종합적인 상태를 기록합니다. 어떤 결과가 <br />나올지 예측할 수 없는, 그래픽의 전반적인 분위기와 관련이 <br />있습니다.
+          </p>
+        </article>
+        <article data-reveal>
+          <!-- System copy block 03: generation-rule explanation. -->
+          <h3>Rule</h3>
+          <p>기록은 단순 저장되지 않고, 날짜 시드와 입력 파라미터를 <br />기반으로 한 결정론적 생성 알고리즘을 통과합니다.<br />
+            행위 카테고리는 형태 생성 모듈을 선택하고, 수치 데이터는 <br />좌표, 레이어, 밀도, 왜곡 강도로 매핑됩니다. 감정상태는 색상 <br />스펙트럼과 후처리 규칙을 조율하며, 단위는 구조를
+            무너뜨리지 <br />않는
+            범위에서 미세한 노이즈를 삽입합니다. 결과적으로 하나의 <br />하루는 반복 재현 가능한 동시에, 개인의 입력 차이를 반영한 <br />고유한 1000 x 1000 그래픽으로 아카이빙됩니다.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ribbon-section scene" data-scene>
+      <div class="ribbon-track" aria-hidden="true">
+        <!-- Ribbon text: repeated background marquee text. Keep it long enough to fill wide screens. -->
+        <div class="ribbon-line">LOG / LIFE OF GRAPHICS / DAILY OUTPUT / PIXEL ARCHIVE /</div>
+        <div class="ribbon-line reverse">LOG / LIFE OF GRAPHICS / DAILY OUTPUT / PIXEL ARCHIVE /</div>
+      </div>
+      <div class="ribbon-copy" data-reveal>
+        <!-- Graphic language copy: section 03 title and body. -->
+        <p class="section-index">03</p>
+        <h2>Graphic Language</h2>
+        <p>LOG는 일상의 신호를 수치화된 픽셀 그래픽의 범위로 번역합니다.</p>
+      </div>
+      <div class="language-logo" data-reveal aria-label="LOG 브랜드 로고">
+        <img src="./assets/brand/logos2.svg" alt="Life Of Graphics 로고" />
+      </div>
+    </section>
+
+    <section class="split-showcase scene" data-scene>
+      <div class="showcase-copy" data-reveal>
+        <!-- Showcase copy: section 04 is for staged usage images, phone-in-hand composites, or exhibition mockups. -->
+        <p class="section-index">04</p>
+        <h2>In Use</h2>
+        <p>LOG는 단순한 그래픽 생성 도구가 아니라, <br />일상을 기록하는 새로운 가이드라인을 <br />제시하는 서비스입니다.</p>
+      </div>
+      <div class="showcase-grid" aria-label="대표 이미지 자리">
+        <!-- Showcase images: replace with lifestyle/mockup images. First item works best as the main staged scene. -->
+        <figure class="showcase-cover" data-reveal>
+          <img src="./assets/showcase/usage-scene-1.PNG" alt="LOG 사용 장면 연출 이미지" />
+          <span>Usage Scene 01</span>
+        </figure>
+        <figure class="showcase-contain" data-reveal>
+          <img src="./assets/showcase/phone-mockup-2.png" alt="스마트폰에서 LOG를 사용하는 목업 이미지" />
+          <span>Phone Mockup 02</span>
+        </figure>
+        <figure class="showcase-cover" data-reveal>
+          <img src="./assets/showcase/exhibition-view-3.png" alt="LOG 전시 화면 연출 이미지" />
+          <span>Exhibition View 03</span>
+        </figure>
+      </div>
+    </section>
+
+    <section class="access-section scene" id="access" data-scene>
+      <div class="access-copy" data-reveal>
+        <!-- Access copy: QR section title and explanation. -->
+        <p class="section-index">05</p>
+        <h2>Access LOG</h2>
+        <p>QR 코드를 통해 직접 LOG의 서비스를 체험해보세요.</p>
+      </div>
+      <!-- QR placeholder: replace the inner grid with a QR image. Keep the source square. -->
+      <div class="qr-placeholder" aria-label="QR 코드 이미지 자리" data-reveal>
+        <div class="qr-stack" aria-hidden="true">
+          <img class="qr-image primary" src="./assets/qr/qr-code.png" alt="" />
+          <img class="qr-image secondary" src="./assets/qr/qr-code2.png" alt="" />
+        </div>
+        <span class="sr-only">LOG 접속 QR 코드</span>
+        <span>SCAN LOG</span>
+      </div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="archive-heading" data-reveal>
+        <!-- Archive heading: title/body above the generated graphics grid. -->
+        <p class="section-index">06</p>
+        <h2>Generated Graphics</h2>
+        <p>현재까지 생성된 그래픽입니다.</p>
+      </div>
+      <div class="archive-grid" aria-label="생성 그래픽 목록" data-archive-grid>
+        <!-- Archive grid: script.js auto-loads ./assets/archive/archive1.png, archive2.png, ... into this grid. -->
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js?v=20260526-3"></script>
+</body>
+
+</html>
