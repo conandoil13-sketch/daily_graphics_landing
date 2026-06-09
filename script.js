@@ -195,7 +195,7 @@ function drawPixelGraphic(canvas, seed, density = 0.18) {
   const cells = 48;
   const pixel = size / cells;
   const random = rngFrom(seed);
-  const palette = ["#151512", "#5de23d", "#b3ea6c", "#f26464", "#235bc7", "#6b6b66"];
+  const palette = ["#151512", "#5de23d", "#b3ea6c", "#8b17ad", "#8b17ad", "#6b6b66"];
 
   context.imageSmoothingEnabled = false;
   context.fillStyle = "#f8f7f2";
