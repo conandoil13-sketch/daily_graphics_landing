@@ -280,12 +280,14 @@ a {
   gap: 7vw;
   padding: 12vh 7vw;
   border-top: 1px solid var(--line);
+  overflow: clip;
 }
 
 .statement-pin {
   position: sticky;
   top: 120px;
   align-self: start;
+  z-index: 1;
 }
 
 .statement h2 {
@@ -316,6 +318,19 @@ a {
   align-self: end;
   margin-top: 62vh;
   padding-bottom: 10vh;
+  z-index: 1;
+}
+
+.statement-logo {
+  position: absolute;
+  right: 7vw;
+  bottom: 13vh;
+  width: min(22vw, 300px);
+  min-width: 180px;
+  opacity: 0.075;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  user-select: none;
 }
 
 .statement-copy p,
@@ -924,6 +939,14 @@ a {
 
   .statement-copy {
     margin-top: 8vh;
+  }
+
+  .statement-logo {
+    right: 20px;
+    bottom: 8vh;
+    width: min(42vw, 220px);
+    min-width: 132px;
+    opacity: 0.06;
   }
 
   .phone-sticky,
